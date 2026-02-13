@@ -1,0 +1,126 @@
+{
+	icon: {
+		components: {
+			"ftbquests:icon": "curios:textures/gui/curios/button_highlighted.png"
+		}
+		id: "ftbquests:custom_icon"
+	}
+	id: "1B90BDE1AD083BBA"
+	loot_size: 1
+	order_index: 67
+	rewards: [
+		{
+			command: "/curios add an_focus @s 1"
+			feedback_message: "Added Ars Nouveau Focus Curio Slot"
+			icon: {
+				id: "ars_elemental:debug"
+			}
+			id: "342B8F576B06EEFF"
+			permission_level: 3
+			type: "command"
+		}
+		{
+			command: "/curios add head @s 1"
+			feedback_message: "Added Head Curio Slot"
+			icon: {
+				id: "minecraft:player_head"
+			}
+			id: "4D69DB0EB94D6166"
+			permission_level: 3
+			type: "command"
+		}
+		{
+			command: "/curios add necklace @s 1"
+			feedback_message: "Added Necklace Curio Slot"
+			icon: {
+				components: {
+					"ftbquests:missing_item": "relics:reflection_necklace"
+				}
+				id: "ftbquests:missing_item"
+			}
+			id: "3CB6A78132101CF9"
+			permission_level: 3
+			type: "command"
+		}
+		{
+			command: "/curios add back @s 1"
+			feedback_message: "Added Back Curio Slot"
+			icon: {
+				components: {
+					"sophisticatedcore:accent_color": -393218
+					"sophisticatedcore:main_color": -393218
+				}
+				id: "sophisticatedbackpacks:backpack"
+			}
+			id: "204C094BCB3A0668"
+			permission_level: 3
+			type: "command"
+		}
+		{
+			command: "/curios add bracelet @s 1"
+			icon: {
+				id: "silentgear:bracelet"
+			}
+			id: "20C7FA090634760B"
+			permission_level: 3
+			type: "command"
+		}
+		{
+			command: "/curios add hands @s 1"
+			icon: {
+				components: {
+					"ftbquests:missing_item": "relics:rage_glove"
+				}
+				id: "ftbquests:missing_item"
+			}
+			id: "4B4E6E0741A62FB9"
+			permission_level: 3
+			type: "command"
+		}
+		{
+			command: "/curios add ring @s 1"
+			icon: {
+				id: "irons_spellbooks:emerald_stoneplate_ring"
+			}
+			id: "1FA0D520E337EE54"
+			permission_level: 3
+			type: "command"
+		}
+		{
+			command: "/curios add belt @s 1"
+			icon: {
+				id: "toolbelt:belt"
+			}
+			id: "28110E1A8FB59355"
+			permission_level: 3
+			type: "command"
+		}
+		{
+			command: "/curios add feet @s 1"
+			icon: {
+				components: {
+					"ftbquests:missing_item": "relics:phantom_boot"
+				}
+				id: "ftbquests:missing_item"
+			}
+			id: "57F58718AA395BAF"
+			permission_level: 3
+			type: "command"
+		}
+		{
+			command: "/curios add charm @s 1"
+			icon: {
+				components: {
+					"minecraft:potion_contents": {
+						potion: "minecraft:long_night_vision"
+					}
+				}
+				id: "apotheosis:potion_charm"
+			}
+			id: "075F9862BFD15149"
+			permission_level: 3
+			type: "command"
+		}
+	]
+	use_title: true
+}

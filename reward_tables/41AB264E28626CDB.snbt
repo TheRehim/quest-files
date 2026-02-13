@@ -1,0 +1,52 @@
+{
+	icon: {
+		components: {
+			"ftbquests:missing_item": "relics:magic_mirror"
+		}
+		id: "ftbquests:missing_item"
+	}
+	id: "41AB264E28626CDB"
+	loot_crate: {
+		color: 43520
+		drops: {
+			boss: 0
+			monster: 0
+			passive: 0
+		}
+		glow: 1b
+		item_name: "Relic Bag"
+		string_id: "relic_bag"
+	}
+	loot_size: 1
+	order_index: 7
+	rewards: [
+		{ id: "3896B1F66BFC471B", item: { components: { "ftbquests:missing_item": "relics:reflection_necklace" }, count: 1, id: "ftbquests:missing_item" } }
+		{ id: "793940DEC2A8D527", item: { components: { "ftbquests:missing_item": "relics:magma_walker" }, count: 1, id: "ftbquests:missing_item" } }
+		{ id: "705AE41D1932BDD2", item: { components: { "ftbquests:missing_item": "relics:aqua_walker" }, count: 1, id: "ftbquests:missing_item" } }
+		{ id: "46EA21A75A2CC8CE", item: { components: { "ftbquests:missing_item": "relics:midnight_robe" }, count: 1, id: "ftbquests:missing_item" } }
+		{ id: "21B7CB1EDCA91CDB", item: { components: { "ftbquests:missing_item": "relics:drowned_belt" }, count: 1, id: "ftbquests:missing_item" } }
+		{ id: "6D795A5FFD41F54C", item: { components: { "relics:data": { abilities: { abilities: { paralysis: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 0 }, points: 0, research: { links: { }, researched: 0b }, stats: { duration: { initialValue: 0.90291d } } }, shock: { extender: { cooldown: 0, cooldownCap: 0, ticking: 1b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { damage: { initialValue: 0.95775d } } }, unsinkable: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { } } } }, leveling: { experience: 0, level: 0, luck: 0, points: 0 } } }, count: 1, id: "relics:jellyfish_necklace" } }
+		{ id: "4FAA9BF18CEB82A9", item: { components: { "ftbquests:missing_item": "relics:hunter_belt" }, count: 1, id: "ftbquests:missing_item" } }
+		{ id: "0CA70A7910399DB7", item: { components: { "ftbquests:missing_item": "relics:rage_glove" }, count: 1, id: "ftbquests:missing_item" } }
+		{ id: "01D526CD3058A0BB", item: { components: { "ftbquests:missing_item": "relics:ice_skates" }, count: 1, id: "ftbquests:missing_item" } }
+		{ id: "6B8A5146723B27A2", item: { components: { "ftbquests:missing_item": "relics:bastion_ring" }, count: 1, id: "ftbquests:missing_item" } }
+		{ id: "17AE1CC59203EE6C", item: { components: { "ftbquests:missing_item": "relics:chorus_inhibitor" }, count: 1, id: "ftbquests:missing_item" } }
+		{ id: "7EE451A9CEB2F936", item: { components: { "ftbquests:missing_item": "relics:space_dissector" }, count: 1, id: "ftbquests:missing_item" } }
+		{ id: "7989FBEAB34729B5", item: { components: { "ftbquests:missing_item": "relics:holy_locket" }, count: 1, id: "ftbquests:missing_item" } }
+		{ id: "6DA379F250C150DA", item: { components: { "ftbquests:missing_item": "relics:enders_hand" }, count: 1, id: "ftbquests:missing_item" } }
+		{ id: "1EF6149DF0ECE5A1", item: { components: { "ftbquests:missing_item": "relics:elytra_booster" }, count: 1, id: "ftbquests:missing_item" } }
+		{ id: "2EC87428D5F90205", item: { components: { "ftbquests:missing_item": "relics:magic_mirror" }, count: 1, id: "ftbquests:missing_item" } }
+		{ id: "3D7E8515EF134137", item: { components: { "ftbquests:missing_item": "relics:ice_breaker" }, count: 1, id: "ftbquests:missing_item" } }
+		{ id: "706F988E7EEF515F", item: { components: { "ftbquests:missing_item": "relics:blazing_flask" }, count: 1, id: "ftbquests:missing_item" } }
+		{ id: "09E4DB3A3A67A065", item: { components: { "ftbquests:missing_item": "relics:spore_sack" }, count: 1, id: "ftbquests:missing_item" } }
+		{ id: "11835067D74A7311", item: { components: { "ftbquests:missing_item": "relics:shadow_glaive" }, count: 1, id: "ftbquests:missing_item" } }
+		{ id: "5DB63B99AB95E29C", item: { components: { "ftbquests:missing_item": "relics:roller_skates" }, count: 1, id: "ftbquests:missing_item" } }
+		{ id: "70D2372609AF26BB", item: { components: { "ftbquests:missing_item": "relics:infinity_ham" }, count: 1, id: "ftbquests:missing_item" } }
+		{ id: "5B499775CF105919", item: { components: { "ftbquests:missing_item": "relics:leather_belt" }, count: 1, id: "ftbquests:missing_item" } }
+		{ id: "2A19F0BB7FDB8F82", item: { components: { "ftbquests:missing_item": "relics:wool_mitten" }, count: 1, id: "ftbquests:missing_item" } }
+		{ id: "408ABE4DFDF58AD9", item: { components: { "ftbquests:missing_item": "relics:amphibian_boot" }, count: 1, id: "ftbquests:missing_item" } }
+		{ id: "38EED0153926D055", item: { components: { "ftbquests:missing_item": "relics:phantom_boot" }, count: 1, id: "ftbquests:missing_item" } }
+		{ id: "2E9B64F9A87C9109", item: { components: { "relics:data": { abilities: { abilities: { bounce: { extender: { cooldown: 0, cooldownCap: 0, ticking: 1b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { power: { initialValue: 0.40814d } } } } }, leveling: { experience: 0, level: 0, luck: 0, points: 0 } } }, count: 1, id: "relics:springy_boot" } }
+	]
+	use_title: true
+}
